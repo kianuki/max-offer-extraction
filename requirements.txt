@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+scipy
+transformers
+torch
+matplotlib
+# только для src/llm.py (в итоговое решение не входит)
+peft
+bitsandbytes
