@@ -3,17 +3,14 @@
 Сравниваем вложенную OOF студента на эталоне (hard), студента с подсказками учителя (distill),
 самого учителя (итоговый ансамбль) и ruRoberta-large в той же роли (одна извлекающая модель).
 
-    python experiments/student_eval.py --students hard=artifacts/student_dl/hard distill=artifacts/student_dl/distill
+    python src/student_eval.py --students hard=artifacts/student_dl/hard distill=artifacts/student_dl/distill
 """
 import argparse
-import os
-import sys
 import glob
 
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
 from final import bootstrap_delta, nested_oof, predict_with, report, tune
 from utils import VERTICALS, fold_of, load_data, save_answer
 

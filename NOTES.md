@@ -145,5 +145,6 @@ src/
   final.py            # ансамбль двух ruRoberta-large
   teacher.py          # ансамбль в виде распределения по фрагментам
   final_llm.py        # смесь с Qwen и итоговый answer.csv
-experiments/          # промежуточные решения, пилоты, оценка студентов, скорость, проверки (checks/)
+  student_eval.py     # пороги студента по OOF, его оценка и ответ на test
+experiments/          # промежуточные решения, пилоты, скорость, проверки (checks/)
 ```
